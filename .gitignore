@@ -1,0 +1,65 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmarks/tests
+.benchmarks/
+.pytest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+.coverage*
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ML artifacts and data (large/generated)
+hybridrec-backend/checkpoints/
+hybridrec-backend/data/raw/
+hybridrec-backend/data/processed/
+hybridrec-backend/mlruns/
+hybridrec-backend/mlflow.db
+
+# Node/Next
+**/node_modules/
+hybridrec-frontend/.next/
+hybridrec-frontend/out/
+hybridrec-frontend/.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Package managers
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.pnpm-store/
+
+# Env files (keep examples)
+.env
+.env.*
+!.env.example
+!hybridrec-backend/.env.example
+!hybridrec-frontend/.env.example
+
+# Editor
+.vscode/

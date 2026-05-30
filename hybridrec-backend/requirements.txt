@@ -1,0 +1,27 @@
+# ── Core ML ───────────────────────────────────────────────────────────────────
+torch
+numpy
+scipy
+scikit-learn
+
+# ── Recommender libraries ─────────────────────────────────────────────────────
+implicit         # ALS with C++ backend (uses scikit-learn's TruncatedSVD for SVD)
+
+# ── Data ──────────────────────────────────────────────────────────────────────
+pandas
+pyarrow          # parquet read/write
+fastparquet   # alternative parquet engine
+
+# ── API ───────────────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# ── Experiment Tracking ───────────────────────────────────────────────────────
+mlflow
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+tqdm
+joblib

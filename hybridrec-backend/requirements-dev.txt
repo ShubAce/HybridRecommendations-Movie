@@ -1,0 +1,16 @@
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest
+pytest-asyncio
+httpx         # async test client for FastAPI
+
+# ── Code quality ──────────────────────────────────────────────────────────────
+black
+ruff
+mypy
+
+# ── Notebooks ─────────────────────────────────────────────────────────────────
+jupyter
+ipykernel
+matplotlib
+seaborn
+umap-learn       # for Phase 3 embedding visualization
